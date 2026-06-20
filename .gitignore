@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+web/.next/
+web/out/
+web/build/
+
+# Production
+dist/
+build/
+
+# Environment & secrets
+.env
+.env*.local
+.env.local
+.env.development
+.env.test
+.env.production
+*.pem
+*.key
+
+# SST
+.sst/
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+web/next-env.d.ts
+
+# Misc
+.temp
+.cache
